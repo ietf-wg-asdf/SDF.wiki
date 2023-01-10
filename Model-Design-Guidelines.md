@@ -12,6 +12,9 @@ Please capture considerations for a Model Design Guidelines document here.
   * eco-system specifics (e.g., LwM2M IDs) and protocol details (e.g., if value is bitfield or set of booleans) to mapping file
 
 * How to model special structures (bit fields, arrays, objects..)
+  * useful to break down to separate affordances to give control (defined terms, descriptions, interactions, etc.) on SDF level
+  * sometimes(?) better as a single data type
+    * sub-structure defined with sdfData definitions
 
 * How to name things
   * names are interpreted in the context (e.g., affordance name "current value" in the context of object "temperature" means "current value of temperature")
