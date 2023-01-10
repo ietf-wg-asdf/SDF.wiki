@@ -2,6 +2,11 @@ Please capture considerations for a Model Design Guidelines document here.
 
 
 * What should be modelled as object / affordance / sdfData (/ Thing)
+  * identifying atomic, re-usable parts
+    * "value of sensor" -> data
+    * "get current value" -> affordance
+    * "temperature sensor" -> object
+    * "fridge" -> thing
 
 * What kind of things should go to the SDF model and what to a mapping file
   * eco-system specifics (e.g., LwM2M IDs) and protocol details (e.g., if value is bitfield or set of booleans) to mapping file
