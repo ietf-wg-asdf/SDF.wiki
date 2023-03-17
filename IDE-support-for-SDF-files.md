@@ -1,4 +1,4 @@
-The following snippet for [Visual Studio Code settings](https://code.visualstudio.com/docs/languages/json#_mapping-in-the-user-settings) enables validation and code completion for SDF files.
+The following snippet for [Visual Studio Code settings](https://code.visualstudio.com/docs/languages/json#_mapping-in-the-user-settings) enables validation and code completion for SDF files (with filename extension `.sdf.json`).
 
 ```
     "json.schemas": [
@@ -10,3 +10,4 @@ The following snippet for [Visual Studio Code settings](https://code.visualstudi
     }
     ]
 ```
+
