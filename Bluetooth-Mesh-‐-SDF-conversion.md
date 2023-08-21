@@ -4,4 +4,6 @@ For this particular study, we selected the Bluetooth Mesh Models that were intro
 
 In the following document, we describe the findings of this study and suggest a way to make mapping between Bluetooth Mesh models and SDF. There are some discussion topics listed at the end of the document. However, at the time of writing, it seems that in general SDF is well designed to describe also these Bluetooth Mesh models. 
 
-[BluetoothMesh-SDF_0.9_230818.pdf](https://github.com/ietf-wg-asdf/SDF/files/12379851/BluetoothMesh-SDF_0.9_230818.pdf)
+Updated version 21.8.2023:
+
+[BluetoothMesh-SDF_0.91_230821.pdf](https://github.com/ietf-wg-asdf/SDF/files/12396961/BluetoothMesh-SDF_0.91_230821.pdf)
